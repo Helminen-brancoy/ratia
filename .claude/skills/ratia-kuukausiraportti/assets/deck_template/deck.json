@@ -1,0 +1,25 @@
+{
+  "v": 5,
+  "createdOnFiles": {"v": 1, "at": "2026-12-07T11:00:09Z"},
+  "lists": "css",
+  "format": {"v": 1, "shared": ["project/deck.css"]},
+  "title": "Ratia – kuukausiraportti marraskuu 2026",
+  "cover": "cover",
+  "order": ["cover", "summary", "ads", "meta", "google", "traffic", "sales", "email", "year", "target", "stock", "baskets", "discuss", "appendix"],
+  "sections": {
+    "s1": {"description": "Kansi ja marraskuun yhteenveto", "start": "cover"},
+    "s2": {"description": "Mainonta: yhteensä, Meta ja Google Ads", "start": "ads"},
+    "s3": {"description": "Liikenne, myynti ja sähköposti", "start": "traffic"},
+    "s4": {"description": "Vuosi kuvaajana ja tavoite 2026", "start": "year"},
+    "s5": {"description": "Varasto ja ostoskorit", "start": "stock"},
+    "s6": {"description": "Kysymykset Ratialle ja liite", "start": "discuss"}
+  },
+  "faces": {
+    "inter-display": {"family": "Inter Display", "src": "project/ds/brancoydesignsystem_f69b7d/assets/fonts/InterDisplay-Regular.woff2"},
+    "intervariable": {"family": "InterVariable", "src": "project/ds/brancoydesignsystem_f69b7d/assets/fonts/InterVariable.woff2"},
+    "geist-mono": {"family": "Geist Mono", "href": "https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap"}
+  },
+  "designSystems": [
+    {"title": "Brancoy Design System", "namespace": "brancoydesignsystem_f69b7d", "artifact": "https://claude.ai/artifact/HKUa7QBtWXzMvwqcf8aqjS", "version": "1796239056-d225", "copiedAt": "2026-12-07T11:09:28Z"}
+  ]
+}
